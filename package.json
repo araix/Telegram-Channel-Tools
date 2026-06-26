@@ -1,0 +1,22 @@
+{
+  "name": "telegram-channel-tools",
+  "version": "2.0.0",
+  "description": "Telegram channel tools — download, upload and clear via user account (MTProto) or bot (Bot API)",
+  "type": "module",
+  "scripts": {
+    "download"    : "node user/downloader.js",
+    "upload"      : "node user/upload.js",
+    "clear"       : "node user/clear-channel.js",
+    "bot:download": "node bot/bot-download.js",
+    "bot:upload"  : "node bot/bot-upload.js",
+    "bot:delete"  : "node bot/bot-delete.js"
+  },
+  "dependencies": {
+    "dotenv"               : "^16.4.5",
+    "node-telegram-bot-api": "^0.66.0",
+    "telegram"             : "^2.26.22"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
